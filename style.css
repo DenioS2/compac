@@ -1,0 +1,89 @@
+body { 
+    font-family: sans-serif; 
+    margin: 0; 
+    display: flex; 
+    justify-content: center; 
+    background-color: #2C3947; 
+    padding: 20px; 
+}
+
+.container { 
+    text-align: center;
+    width: 100%; 
+    max-width: 500px; 
+    background: rgb(63, 63, 63); 
+    padding: 20px; 
+    border-radius: 12px; 
+    box-shadow: 0 6px 15px rgba(243, 243, 243, 0.795); 
+}
+
+h2 { 
+    text-align: center; 
+    color: #E8EDF2; 
+    margin-top: 0; 
+}
+
+.bloco { 
+    width: 100%; 
+    margin-bottom: 12px; 
+    text-align: left; 
+}
+
+label { 
+    text-align: center;
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+    color: #C2A56D; 
+    font-size: 20px; 
+}
+
+input { 
+    text-align: center;
+    width: 100%; 
+    padding: 12px; 
+    font-size: 16px; 
+    border: 1px solid #ccc; 
+    border-radius: 8px; 
+    box-sizing: border-box; 
+}
+
+input:read-only { 
+    background-color: #547A95; 
+    color: #ffffff; 
+}
+
+.resultado-campo { 
+    text-align: center;
+    background: #b7ccdb; 
+    padding-top: 8px; 
+    padding-bottom: 8px;
+    border-radius: 7px; 
+    border-left: 5px solid #547A95; 
+    margin-top: 5px; 
+}
+
+.valor-calculado { 
+    font-weight: bold; 
+    color: #2600ff; 
+    font-size: 18px; 
+}
+
+.status { 
+    font-size: 12px; 
+    font-weight: bold; 
+    margin-top: 4px; 
+}
+
+.alerta {
+    text-align: center;
+    color: red;
+    font-size: 15px;
+    margin: 2px 0;
+}
+
+hr { 
+    border: 0; 
+    border-top: 1px solid #eee; 
+    margin: 20px 0; 
+}
